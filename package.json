@@ -1,0 +1,13 @@
+{
+  "name": "deepashree-ng-portfolio",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Website for Deepashree N.G - Software Engineer | Full Stack Developer",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y serve -l 3000",
+    "start": "npx -y serve -l 3000"
+  },
+  "keywords": [],
+  "author": "Deepashree N.G",
+  "license": "ISC"
+}
