@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepashree N.G | Software Engineer & Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Deepashree N.G - Computer Science graduate, Software Engineer Intern, and Full Stack Developer skilled in React.js, Node.js, and AI applications.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sky Blue Animated Background Canvas & Floating Glow Orbs -->
+  <canvas id="sky-particles-canvas"></canvas>
+  <div class="sky-ambient-blob blob-1"></div>
+  <div class="sky-ambient-blob blob-2"></div>
+  <div class="sky-ambient-blob blob-3"></div>
+
+  <!-- ==========================================================================
+       HEADER / NAVBAR
+       ========================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-brand">
+        Deepashree N.G <span class="brand-dot"></span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-glow"></div>
+      <div class="container hero-grid">
+        
+        <!-- LEFT SIDE CONTENT -->
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Available for Software Engineering Roles
+          </div>
+          <h2 class="hero-greeting">Hi, I'm Deepashree N.G</h2>
+          <h1 class="hero-title">Software Engineer</h1>
+          <h3 class="hero-subtitle">Full Stack Developer passionate about building efficient, user-focused applications and AI-powered solutions.</h3>
+          
+          <p class="hero-paragraph">
+            Computer Science graduate with practical experience in Full Stack Development and AI-based applications. I enjoy solving problems, building useful products, and continuously learning new technologies.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <i data-lucide="folder-kanban"></i> View My Projects
+            </a>
+            <a href="Deepashree_NG_Resume.pdf" download="Deepashree_NG_Resume.pdf" id="download-resume-btn" class="btn btn-secondary">
+              <i data-lucide="download"></i> Download Resume
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE: PROFILE IMAGE CONTAINER -->
+        <div class="hero-profile-container">
+          <div class="profile-card">
+            
+            <!-- FLOATING BADGE -->
+            <div class="floating-badge">
+              <i data-lucide="award"></i>
+              <span>B.E. CS (2022 – 2026)</span>
+            </div>
+
+            <!-- PROFILE AVATAR WRAPPER -->
+            <div class="profile-avatar-wrapper">
+              <img src="profile.png" alt="Deepashree N.G" class="profile-img-preview" id="profile-img-preview" style="display: block;">
+              <div class="profile-avatar-placeholder" id="profile-avatar-placeholder" style="display: none;">
+                <span class="avatar-initials">DS</span>
+                <span class="avatar-name-sub">Deepashree N.G</span>
+              </div>
+              <label for="profile-upload-input" class="upload-photo-btn" title="Add your photo">
+                <i data-lucide="camera" style="width: 14px; height: 14px;"></i> Photo
+              </label>
+              <input type="file" id="profile-upload-input" accept="image/*" style="display: none;">
+            </div>
+
+            <!-- PROFILE CARD DETAILS -->
+            <div class="profile-details">
+              <h3>Deepashree N.G</h3>
+              <p>Software Engineer | Full Stack Developer</p>
+              
+              <div class="profile-tags">
+                <span class="chip">React.js</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">SQL</span>
+                <span class="chip">AI / OCR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ABOUT SECTION
+         ========================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Biography</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">A glimpse into my background, core competencies, and professional philosophy.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Professional Narrative -->
+          <div class="about-text-content">
+            <p>
+              Computer Science graduate with practical experience in Full Stack Development and AI-based applications. Skilled in <strong>React.js, Node.js, JavaScript, SQL, Git, and GitHub</strong>, with a strong foundation in software development principles, problem-solving, and collaborative teamwork.
+            </p>
+            <p>
+              My journey in software engineering focuses on building scalable <strong>Full Stack Development</strong> products and innovative <strong>AI-based applications</strong>. I am dedicated to engineering <strong>user-focused software</strong> that solves real-world challenges. Driven by <strong>continuous learning</strong> and structured <strong>problem solving</strong>, I thrive in environments that value <strong>team collaboration</strong> and Agile methodologies.
+            </p>
+          </div>
+
+          <!-- Right Column: Quick Highlights Grid -->
+          <div class="about-highlights-grid">
+            
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i data-lucide="briefcase"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>Software Engineer Intern</h4>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i data-lucide="layers"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>Full Stack Development</h4>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i data-lucide="bot"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>AI-based Applications</h4>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i data-lucide="code-2"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>React.js & Node.js</h4>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i data-lucide="database"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>JavaScript & SQL</h4>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i data-lucide="users"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>Agile/Scrum Experience</h4>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         EXPERIENCE SECTION
+         ========================================================================== -->
+    <section class="section" id="experience" style="background-color: var(--bg-card-alt);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career History</span>
+          <h2 class="section-title">Experience</h2>
+          <p class="section-subtitle">Practical industry experience and software engineering internships.</p>
+        </div>
+
+        <div class="timeline">
+          
+          <!-- EXPERIENCE 1: Microdegree -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="experience-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Software Engineer Intern</h3>
+                  <div class="exp-company">
+                    <i data-lucide="building-2"></i> Microdegree
+                  </div>
+                </div>
+                <span class="exp-duration">June 2026 – Present</span>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>Contributing to the development and maintenance of web applications using modern technologies and best practices.</li>
+                <li>Collaborating with cross-functional teams in an Agile/Scrum environment.</li>
+                <li>Assisting in developing, testing, and debugging software features.</li>
+                <li>Participating in code reviews, sprint planning, and daily stand-ups.</li>
+                <li>Gaining hands-on experience with the Software Development Life Cycle.</li>
+              </ul>
+
+              <div class="exp-tech-stack">
+                <span class="tech-badge">Web Applications</span>
+                <span class="tech-badge">Agile / Scrum</span>
+                <span class="tech-badge">SDLC</span>
+                <span class="tech-badge">Code Review</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- EXPERIENCE 2: Prinston Smart Engineers -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="experience-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Full Stack Developer Intern</h3>
+                  <div class="exp-company">
+                    <i data-lucide="building-2"></i> Prinston Smart Engineers
+                  </div>
+                </div>
+                <span class="exp-duration">February 2026 – May 2026</span>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>Developed a full-stack bus ticket booking application.</li>
+                <li>Used React.js, Node.js, Express.js, and MongoDB.</li>
+                <li>Implemented user authentication, bus search, seat selection, and ticket booking.</li>
+                <li>Added booking history management.</li>
+                <li>Integrated RESTful APIs.</li>
+                <li>Built a responsive user interface.</li>
+              </ul>
+
+              <div class="exp-tech-stack">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express.js</span>
+                <span class="tech-badge">MongoDB</span>
+                <span class="tech-badge">REST API</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROJECTS SECTION
+         ========================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Key software engineering projects demonstrating full-stack and AI capabilities.</p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- PROJECT 1: Interactive Algorithm Visualizer -->
+          <div class="project-card">
+            <div class="project-header-visual">
+              <span class="project-category-tag">Data Structures & Algorithms</span>
+              <i data-lucide="bar-chart-3" class="project-visual-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Interactive Algorithm Visualizer</h3>
+              <p class="project-description">
+                An interactive web application designed to make Data Structures and Algorithms easier to understand through visual learning.
+              </p>
+
+              <div class="project-features">
+                <h5>Key Features</h5>
+                <ul class="feature-list">
+                  <li>Sorting algorithms</li>
+                  <li>Searching algorithms</li>
+                  <li>Shortest path algorithms</li>
+                  <li>Minimum spanning tree</li>
+                  <li>Step-by-step execution</li>
+                  <li>Custom inputs</li>
+                  <li>Speed controls</li>
+                  <li>Responsive interface</li>
+                </ul>
+              </div>
+
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>GSAP</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary" onclick="openAlgoModal()">
+                  <i data-lucide="play-circle"></i> Live Demo
+                </button>
+                <a href="https://github.com/deepashri894" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 2: AI-Powered Handwritten Notes Converter -->
+          <div class="project-card">
+            <div class="project-header-visual" style="background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);">
+              <span class="project-category-tag">AI & Mobile App</span>
+              <i data-lucide="sparkles" class="project-visual-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI-Powered Handwritten Notes Converter</h3>
+              <p class="project-description">
+                A Flutter-based application that converts handwritten notes into digital text using OCR and AI while improving organization and productivity.
+              </p>
+
+              <div class="project-features">
+                <h5>Key Features</h5>
+                <ul class="feature-list">
+                  <li>OCR text conversion</li>
+                  <li>AI-generated summaries</li>
+                  <li>Smart search</li>
+                  <li>Auto table of contents</li>
+                  <li>Firebase cloud storage</li>
+                  <li>Real-time sync</li>
+                  <li>Intuitive note layout</li>
+                </ul>
+              </div>
+
+              <div class="project-tech">
+                <span>Flutter</span>
+                <span>OCR</span>
+                <span>AI</span>
+                <span>Firebase</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary" onclick="openOcrModal()">
+                  <i data-lucide="eye"></i> View Project
+                </button>
+                <a href="https://github.com/deepashri894" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SKILLS SECTION
+         ========================================================================== -->
+    <section class="section" id="skills" style="background-color: var(--bg-card-alt);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Competencies</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Programming languages, web frameworks, databases, and developer tools.</p>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon">
+                <i data-lucide="code"></i>
+              </div>
+              <h3 class="skill-category-title">Programming Languages</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-pill"><span class="skill-dot"></span> Java</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Python</span>
+              <span class="skill-pill"><span class="skill-dot"></span> C++</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Development -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon">
+                <i data-lucide="globe"></i>
+              </div>
+              <h3 class="skill-category-title">Web Development</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-pill"><span class="skill-dot"></span> HTML</span>
+              <span class="skill-pill"><span class="skill-dot"></span> CSS</span>
+              <span class="skill-pill"><span class="skill-dot"></span> JavaScript</span>
+              <span class="skill-pill"><span class="skill-dot"></span> React.js</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Node.js</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Express.js</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon">
+                <i data-lucide="database"></i>
+              </div>
+              <h3 class="skill-category-title">Databases</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-pill"><span class="skill-dot"></span> MySQL</span>
+              <span class="skill-pill"><span class="skill-dot"></span> MongoDB</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Platforms -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon">
+                <i data-lucide="wrench"></i>
+              </div>
+              <h3 class="skill-category-title">Tools & Platforms</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-pill"><span class="skill-dot"></span> VS Code</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Cursor AI</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Claude Code</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Google App Engine</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Google Cloud Platform</span>
+              <span class="skill-pill"><span class="skill-dot"></span> Git</span>
+              <span class="skill-pill"><span class="skill-dot"></span> GitHub</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         EDUCATION & CERTIFICATIONS SECTION
+         ========================================================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Background</span>
+          <h2 class="section-title">Education & Certifications</h2>
+          <p class="section-subtitle">Academic qualifications and certified technical achievements.</p>
+        </div>
+
+        <div class="edu-cert-grid">
+          
+          <!-- Education Card -->
+          <div class="edu-card">
+            <div class="edu-icon">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div class="edu-details">
+              <h3>B.E. in Computer Science</h3>
+              <div class="institution">Vivekananda College of Engineering & Technology</div>
+              <div class="edu-location"><i data-lucide="map-pin" style="width: 14px; height: 14px;"></i> Puttur, Karnataka</div>
+              <span class="edu-year">2022 – 2026</span>
+            </div>
+          </div>
+
+          <!-- Certifications Card -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <i data-lucide="badge-check"></i>
+            </div>
+            <div class="cert-details">
+              <h3>Database and SQL</h3>
+              <div class="issuer">Infosys Springboard</div>
+              <div class="cert-date"><i data-lucide="check-circle-2" style="width: 14px; height: 14px;"></i> Certified Achievement</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT SECTION
+         ========================================================================== -->
+    <section class="section" id="contact" style="background-color: var(--bg-card-alt);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">Feel free to reach out for software engineering roles, technical projects, or inquiries.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Left Panel: Details & Direct Buttons -->
+          <div class="contact-info-panel">
+            <p class="lead">
+              I'm always interested in building meaningful software, learning new technologies, and collaborating on interesting projects.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method-item">
+                <div class="method-icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="method-details">
+                  <label>Email</label>
+                  <a href="mailto:deepashri894@gmail.com">deepashri894@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div class="method-icon">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="method-details">
+                  <label>Phone</label>
+                  <a href="tel:9731677106">9731677106</a>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div class="method-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="method-details">
+                  <label>Location</label>
+                  <span>Puttur, Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons for Social/Contact -->
+            <div class="social-actions">
+              <a href="mailto:deepashri894@gmail.com" class="btn btn-primary">
+                <i data-lucide="mail"></i> Email Me
+              </a>
+              <a href="https://www.linkedin.com/in/deepashree-n-g-593657257" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i data-lucide="linkedin"></i> LinkedIn
+              </a>
+              <a href="https://github.com/deepashri894" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i data-lucide="github"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Right Panel: Interactive Form -->
+          <div class="contact-form-card">
+            <form id="contact-form" onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="Your Full Name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" class="form-control" placeholder="your.email@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i data-lucide="send"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <ul class="footer-nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Deepashree N.G. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL 1: ALGORITHM VISUALIZER DEMO
+       ========================================================================== -->
+  <div class="modal-overlay" id="algo-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title">Interactive Algorithm Visualizer Demo</h3>
+        <button class="modal-close-btn" onclick="closeModal('algo-modal')">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+          Bubble Sort Execution Preview: Watch step-by-step sorting on an array of custom values.
+        </p>
+
+        <!-- Visual Bar Chart Canvas -->
+        <div class="algo-canvas-container" id="algo-bars-container">
+          <!-- Dynamic bars generated via JS -->
+        </div>
+
+        <div class="algo-controls">
+          <button class="btn btn-primary" onclick="startBubbleSort()">
+            <i data-lucide="play"></i> Run Bubble Sort
+          </button>
+          <button class="btn btn-secondary" onclick="randomizeAlgoArray()">
+            <i data-lucide="refresh-cw"></i> Shuffle Array
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 2: AI OCR NOTES CONVERTER DEMO
+       ========================================================================== -->
+  <div class="modal-overlay" id="ocr-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title">AI-Powered Handwritten Notes Converter</h3>
+        <button class="modal-close-btn" onclick="closeModal('ocr-modal')">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1rem;">
+          Simulated Optical Character Recognition (OCR) & AI Summary extraction:
+        </p>
+
+        <div style="background: var(--bg-main); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.2rem; margin-bottom: 1rem;">
+          <h5 style="font-size: 0.85rem; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.4rem;">Sample Input (Handwritten Scan)</h5>
+          <p style="font-family: 'Comic Sans MS', cursive, sans-serif; font-size: 1.05rem; color: #444; font-style: italic; background: #fff; padding: 0.75rem; border-radius: 6px; border: 1px dashed #ccc;">
+            "Data structures represent ways to organize data. Sorting algorithms like QuickSort have O(n log n) average performance."
+          </p>
+        </div>
+
+        <div style="background: var(--bg-card-alt); border: 1px solid var(--border-primary); border-radius: var(--radius-md); padding: 1.2rem;">
+          <h5 style="font-size: 0.85rem; text-transform: uppercase; color: var(--primary-dark); margin-bottom: 0.4rem;">AI Converted Output & Summary</h5>
+          <p style="font-size: 0.95rem; color: var(--text-main); font-weight: 500;">
+            <strong>Digital Text:</strong> Data structures represent ways to organize data. Sorting algorithms like QuickSort have O(n log n) average performance.
+          </p>
+          <div style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid var(--border-color); font-size: 0.88rem; color: var(--primary-dark);">
+            <i data-lucide="sparkles" style="width: 14px; height: 14px; display: inline;"></i> <strong>AI Summary:</strong> Overview of data structures and QuickSort computational complexity analysis.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 3: GENERIC LINK PLACEHOLDER MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="link-modal">
+    <div class="modal-container" style="max-width: 480px;">
+      <div class="modal-header">
+        <h3 class="modal-title" id="link-modal-title">Link Information</h3>
+        <button class="modal-close-btn" onclick="closeModal('link-modal')">&times;</button>
+      </div>
+      <div class="modal-body" style="text-align: center; padding: 2rem 1.5rem;">
+        <i data-lucide="info" style="width: 48px; height: 48px; color: var(--primary); margin-bottom: 1rem;"></i>
+        <h4 style="font-size: 1.15rem; margin-bottom: 0.5rem;" id="link-modal-heading">Placeholder Link</h4>
+        <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem;" id="link-modal-text">
+          This link is currently set to a clean placeholder as specified. You can easily add your live URL here!
+        </p>
+        <button class="btn btn-primary" onclick="closeModal('link-modal')" style="width: 100%;">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-notification" id="toast">
+    <i data-lucide="check-circle" style="color: #22c55e;"></i>
+    <span id="toast-message">Action completed successfully!</span>
+  </div>
+
+  <!-- JavaScript Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
